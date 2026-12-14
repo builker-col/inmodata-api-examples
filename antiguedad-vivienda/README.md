@@ -1,0 +1,54 @@
+# ¿Cuánto menos se pide por un apartamento usado?
+
+Comparación de apartamentos en venta del mismo barrio, estrato y tamaño similar según su antigüedad, con la [API de InmoData](https://docs.inmodata.builker.com).
+
+**Notebook completo:** [antiguedad_precio_vivienda.ipynb](antiguedad_precio_vivienda.ipynb)
+
+## Resultados
+
+Avisos vigentes al 11 de diciembre de 2026. Diferencia frente a edificios de 0 a 8 años en Bogotá:
+
+| Antigüedad | Precio pedido por m² | Cuota de administración |
+|---|---|---|
+| 9 a 15 años | -9 % | +4 % |
+| 16 a 30 años | -25 % | -3 % |
+| Más de 30 años | -34 % (IC 95 %: -38 a -31) | -6 % |
+
+![Precio por antigüedad en cuatro ciudades](figures/01_precio_por_antiguedad.png)
+
+![Precio y administración en Bogotá](figures/02_precio_y_administracion.png)
+
+![Localidades de Bogotá](figures/03_localidades.png)
+
+## Contenido
+
+| Ruta | Qué es |
+|---|---|
+| `antiguedad_precio_vivienda.ipynb` | Análisis completo, con sus salidas |
+| `figures/` | Gráficas en PNG |
+| `results/` | Tablas agregadas por ciudad, estrato, localidad y prueba de sensibilidad |
+
+## Reproducirlo
+
+Necesitas una API key de InmoData ([planes](https://inmodata.builker.com/pricing)). Tarda unos dos minutos.
+
+**En local** (Python 3.10 o posterior), desde esta carpeta:
+
+```bash
+python -m venv .venv
+source .venv/bin/activate
+pip install -r requirements.txt
+cp .env.example .env    # y escribe tu API key
+jupyter lab antiguedad_precio_vivienda.ipynb
+```
+
+**En Google Colab o Kaggle:** importa el notebook y crea el secreto `INMODATA_API_KEY`. En Kaggle, activa además *Internet*.
+
+## Límites
+
+- Son precios pedidos, no de cierre.
+- Compara edificios distintos en un mismo momento: no es una tasa de depreciación.
+- No se sabe si un apartamento antiguo fue remodelado.
+- La antigüedad la declara el anunciante, por rangos.
+
+Los resultados cambian con cada actualización de los datos.
