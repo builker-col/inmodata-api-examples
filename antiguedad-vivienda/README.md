@@ -2,6 +2,8 @@
 
 Comparación de apartamentos en venta del mismo barrio, estrato y tamaño similar según su antigüedad, con la [API de InmoData](https://docs.inmodata.builker.com).
 
+**Publicación:** [Apartamento nuevo vs. antiguo: por qué uno de más de 30 años cuesta hasta 34 % menos en el mismo barrio](https://inmodata.builker.com/blog/apartamento-nuevo-vs-antiguo-precio-bogota)
+
 **Notebook:** [antiguedad_precio_vivienda.ipynb](antiguedad_precio_vivienda.ipynb) · [Abrir en Colab](https://colab.research.google.com/github/builker-col/inmodata-api-examples/blob/main/antiguedad-vivienda/antiguedad_precio_vivienda.ipynb)
 
 El notebook explica el estudio paso a paso: descarga, depuración, por qué los promedios engañan, grupos comparables, intervalos de confianza, pruebas de robustez y un mapa. Si es tu primera vez con la API, empieza por [primeros pasos](../primeros-pasos/).

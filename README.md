@@ -7,7 +7,7 @@ Notebooks para aprender a usar la [API de InmoData](https://docs.inmodata.builke
 | Paso | Qué aprendes | Abrir |
 |---|---|---|
 | 1. [Primeros pasos](primeros-pasos/) | Autenticación, filtros, errores, límites, paginación, polígonos y contexto urbano | [![Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/builker-col/inmodata-api-examples/blob/main/primeros-pasos/primeros_pasos.ipynb) |
-| 2. [¿Cuánto menos se pide por un apartamento usado?](antiguedad-vivienda/) | Un estudio completo: descarga, depuración, grupos comparables, incertidumbre y mapas | [![Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/builker-col/inmodata-api-examples/blob/main/antiguedad-vivienda/antiguedad_precio_vivienda.ipynb) |
+| 2. [¿Cuánto menos se pide por un apartamento usado?](antiguedad-vivienda/) | Un estudio completo: descarga, depuración, grupos comparables, incertidumbre y mapas ([publicación](https://inmodata.builker.com/blog/apartamento-nuevo-vs-antiguo-precio-bogota)) | [![Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/builker-col/inmodata-api-examples/blob/main/antiguedad-vivienda/antiguedad_precio_vivienda.ipynb) |
 
 Cada carpeta es independiente, con su propio README y dependencias. Los notebooks se guardan ejecutados: puedes leerlos en GitHub sin instalar nada.
 
