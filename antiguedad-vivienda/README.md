@@ -2,7 +2,9 @@
 
 Comparación de apartamentos en venta del mismo barrio, estrato y tamaño similar según su antigüedad, con la [API de InmoData](https://docs.inmodata.builker.com).
 
-**Notebook completo:** [antiguedad_precio_vivienda.ipynb](antiguedad_precio_vivienda.ipynb)
+**Notebook:** [antiguedad_precio_vivienda.ipynb](antiguedad_precio_vivienda.ipynb) · [Abrir en Colab](https://colab.research.google.com/github/builker-col/inmodata-api-examples/blob/main/antiguedad-vivienda/antiguedad_precio_vivienda.ipynb)
+
+El notebook explica el estudio paso a paso: descarga, depuración, por qué los promedios engañan, grupos comparables, intervalos de confianza, pruebas de robustez y un mapa. Si es tu primera vez con la API, empieza por [primeros pasos](../primeros-pasos/).
 
 ## Resultados
 
@@ -32,13 +34,15 @@ Controlando además parqueaderos, baños y habitaciones, la diferencia para más
 
 | Ruta | Qué es |
 |---|---|
-| `antiguedad_precio_vivienda.ipynb` | Análisis completo, con sus salidas |
-| `figures/` | Gráficas en PNG |
+| `antiguedad_precio_vivienda.ipynb` | El estudio, con sus salidas |
+| `scripts/figuras.py` | Genera la portada, los mapas y las gráficas de publicación |
+| `figures/` | Las imágenes que produce el script |
 | `results/` | Tablas agregadas por ciudad, estrato, localidad y prueba de sensibilidad |
+| `data/` | Copia local de los avisos (la crea el notebook; git la ignora) |
 
 ## Reproducirlo
 
-Necesitas una API key de InmoData ([planes](https://inmodata.builker.com/pricing)). Tarda unos tres minutos. Usa `GET /v1/listings`, `/v1/geo/zones/search` y `/v1/geo/features`.
+Necesitas una [API key](https://inmodata.builker.com/home/developer/keys). La primera ejecución tarda unos tres minutos; las siguientes usan la copia en `data/` (pon `REFRESH = True` para descargar de nuevo).
 
 **En local** (Python 3.10 o posterior), desde esta carpeta:
 
@@ -51,6 +55,13 @@ jupyter lab antiguedad_precio_vivienda.ipynb
 ```
 
 **En Google Colab o Kaggle:** importa el notebook y crea el secreto `INMODATA_API_KEY`. En Kaggle, activa además *Internet*.
+
+**Figuras de publicación** (después de ejecutar el notebook):
+
+```bash
+pip install -r scripts/requirements.txt
+python scripts/figuras.py
+```
 
 ## Límites
 
