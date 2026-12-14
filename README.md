@@ -4,6 +4,6 @@ Estudios reproducibles sobre la [API comercial de InmoData](https://docs.inmodat
 
 | Estudio | Pregunta | Endpoints |
 |---|---|---|
-| [antiguedad-vivienda](antiguedad-vivienda/) | ¿Cuánto menos se pide por un apartamento usado del mismo barrio y tamaño? | `listings` |
+| [antiguedad-vivienda](antiguedad-vivienda/) | ¿Cuánto menos se pide por un apartamento usado del mismo barrio y tamaño? | `listings`, `geo/zones`, `geo/features` |
 
 No subas API keys ni exportaciones de avisos individuales.

@@ -14,11 +14,19 @@ Avisos vigentes al 11 de diciembre de 2026. Diferencia frente a edificios de 0 a
 | 16 a 30 años | -25 % | -3 % |
 | Más de 30 años | -34 % (IC 95 %: -38 a -31) | -6 % |
 
-![Precio por antigüedad en cuatro ciudades](figures/01_precio_por_antiguedad.png)
+Controlando además parqueaderos, baños y habitaciones, la diferencia para más de 30 años es de -27 %.
 
-![Precio y administración en Bogotá](figures/02_precio_y_administracion.png)
+![Promedios frente a comparación justa](figures/02_promedios_vs_comparacion.png)
 
-![Localidades de Bogotá](figures/03_localidades.png)
+![Mapas de antigüedad y precio](figures/01_mapas_antiguedad_y_precio.png)
+
+![Distribución por grupo comparable](figures/03_distribucion_por_grupo.png)
+
+![Precio y administración](figures/04_precio_y_administracion.png)
+
+![Mapa por localidad](figures/05_mapa_por_localidad.png)
+
+![Comparación entre ciudades](figures/06_ciudades.png)
 
 ## Contenido
 
@@ -30,7 +38,7 @@ Avisos vigentes al 11 de diciembre de 2026. Diferencia frente a edificios de 0 a
 
 ## Reproducirlo
 
-Necesitas una API key de InmoData ([planes](https://inmodata.builker.com/pricing)). Tarda unos dos minutos.
+Necesitas una API key de InmoData ([planes](https://inmodata.builker.com/pricing)). Tarda unos tres minutos. Usa `GET /v1/listings`, `/v1/geo/zones/search` y `/v1/geo/features`.
 
 **En local** (Python 3.10 o posterior), desde esta carpeta:
 
